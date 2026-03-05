@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+server/.env
+
+# Uploads
+uploads/
+server/uploads/
+
+# Logs
+logs
+*.log
+npm-debug.log*

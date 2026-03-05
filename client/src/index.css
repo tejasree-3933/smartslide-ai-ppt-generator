@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8fafc] text-slate-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#3b82f6] hover:bg-[#2563eb] text-white font-semibold py-3 px-6 rounded-xl transition-all active:scale-95 shadow-md flex items-center justify-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply bg-white border border-slate-200 hover:bg-slate-50 text-slate-600 font-semibold py-2 px-4 rounded-xl transition-all flex items-center justify-center gap-2;
+  }
+
+  .input-field {
+    @apply w-full bg-white border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500/10 focus:border-blue-500 transition-all text-slate-700 placeholder:text-slate-400;
+  }
+
+  .card-container {
+    @apply bg-white border border-slate-100 rounded-3xl p-8 shadow-[0_10px_40px_-15px_rgba(0, 0, 0, 0.05)];
+  }
+
+  .pill {
+    @apply inline-flex items-center px-4 py-1 bg-[#dbeafe] text-[#1e40af] font-medium text-xs rounded-lg border border-[#bfdbfe];
+  }
+
+  .bullet-dot {
+    @apply w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 shrink-0;
+  }
+}
+
+/* Specific Header Gradient and Badge */
+.header-badge {
+  @apply inline-flex items-center gap-2 px-4 py-1.5 bg-[#eff6ff] text-[#3b82f6] rounded-full text-xs font-semibold mb-6 ring-1 ring-blue-100;
+}
